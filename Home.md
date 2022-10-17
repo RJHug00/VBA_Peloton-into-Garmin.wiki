@@ -5,11 +5,11 @@ Peloton provides a means for synchronizing its bike workouts with Strava but has
 
 Note: This is a Windows solution and **will NOT work on Apple** machines, even with Microsoft 365 installed.
 
-It sends the second-by-second power, cadence, resistance, and speed recorded by Peloton to Garmin Connect. Computed per-second distance is also included. With a heart rate monitor paired to Peloton during the ride [My Garmin chest monitor is paired with the Peloton Bike+], second-by-second heart rate is transferred and viewable within Garmin Connect alongside the power/cadence data. Detailed Peloton resistance values are included as well, but I haven't found a place where Garmin displays it.
+It sends the second-by-second power, cadence, resistance, and speed recorded by Peloton to Garmin Connect. Computed per-second distance is also included. With a heart rate monitor paired to Peloton during the ride [I pair my Garmin chest strap with the Peloton Bike+], second-by-second heart rate is transferred and viewable within Garmin Connect alongside the power/cadence and other data. Peloton resistance values are included as well, but I haven't found a place where Garmin displays it.
 
 A major distinguishing feature of this implementation is that you'll get 'credit' on Garmin Connect for the time and distance of your Peloton ride activity while carrying all the power/cadence data at the same time. Peloton rides recorded on your Garmin watch would have heart rate data and elapsed time and can be edited after-the-fact for a total distance applicable to a Garmin challenge, but such activities won't have any power or cadence data. Conversely, the Strava workaround and other alternatives will likely have power, cadence, distance, and time [and possibly heart rate], but the distance or time won't count toward Garmin challenges. This solution ticks all the boxes.
 
-Note: Recording Peloton rides on your Garmin watch becomes superfluous. If the watch even captures other metrics like respiration, "Performance Condition", or "Stamina" for cycling activities, there isn't an [easy] way to merge them with the Peloton data. Best case right now is to let Peloton capture heart rate and make peace with losing any other measurements the watch would capture. I am investigating the possibility of "merging" the data - stay tuned.
+Note: Recording Peloton rides on your Garmin watch becomes superfluous. If the watch even captures other metrics like respiration, "Performance Condition", or "Stamina" for cycling activities, there isn't an [easy] way to merge them with the Peloton data. Best case right now is to let Peloton capture heart rate and make peace with losing any other measurements the watch would capture. I am investigating the possibility of "merging" the Peloton and watch data - stay tuned.
 
 There are other ways to get Peloton data into Garmin Connect. A Python implementation can be found here: [https://github.com/philosowaffle/peloton-to-garmin](https://github.com/philosowaffle/peloton-to-garmin). I have no experience with that solution, am not aware of any negative reports, and have seen a few complimentary remarks about it. Quite simply, I'm not a Python enthusiast and didn't want to wander down that rabbit hole. Additionally, I think average non-technical users stand a better chance of reading and making minor modifications to Visual Basic code than they do trying to tweak a Python implementation. And, as mentioned above, such implementations are unlikely to result in Garmin activities that 'count' toward Garmin Connect challenges and badges.
 
@@ -27,15 +27,15 @@ There are other ways to get Peloton data into Garmin Connect. A Python implement
    <li>Leave this Windows Explorer open - we're going to use it again in the next step</li>
    </ol>
 
->    While you can download the four individual .BAS files [located here](https://github.com/RJHug00/VBA_Peloton-into-Garmin) and import them into an Excel workbook or Access database of your own creation, the below setup instructions are based on use of this project's downloadable .XLSM file. The Discussions area identifies the steps to roll-your-own Excel workbook from these .BAS files.
+>    While you can download the individual .BAS files [located here](https://github.com/RJHug00/VBA_Peloton-into-Garmin) and import them into an Excel workbook or Access database of your own creation, the below setup instructions are based on use of this project's downloadable Excel .XLSM file. The Discussions area identifies the steps to roll-your-own Excel workbook from these .BAS files.
 
 2. Download the Excel .XLSM file containing the VBA code:
    <ol type="A">
-   <li><a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin/raw/main/Peloton-to-Garmin.xlsm">Click here</a>. This downloads the file but is not normally expected to open the workbook nor run the VBA code.</li>
+   <li><a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin/raw/main/Peloton-to-Garmin.xlsm">Clicking here</a> will download the file but is not normally expected to open the workbook nor run the VBA code.</li>
    <li>With Windows Explorer, navigate to the folder containing the downloaded file [the FIT file we downloaded should be there too]</li>
-   <li>Cut or Copy the file and the Paste it into a more convenient personal folder of your choosing such as C:\Users\\&lt;you&gt;\Documents</li>
+   <li>Cut or Copy the file and the Paste it into a more convenient personal folder of your choosing such as C:\Users\&lt;you&gt;\Documents</li>
    <li>With Windows Explorer navigated to the folder where you chose to store the Excel XLSM file, right click on the file and select 'Properties'</li>
-   <li>Near the bottom of the popup window, click the checkbox titled 'Unblock'. Then click the OK button<li>
+   <li>Near the bottom of the popup window, click the checkbox titled 'Unblock'. Then click the OK button</li>
    <li>Leave this Windows Explorer open and in this folder - we're going to use it again in the next step</li>
    </ol>
 
