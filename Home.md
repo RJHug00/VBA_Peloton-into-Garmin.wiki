@@ -5,7 +5,7 @@ Peloton supports synchronizing bike workouts with Strava but has no equivalent m
 
 Note: This **does NOT work on Apple** machines right now, even with Microsoft 365 installed.
 
-Second-by-second power, cadence, speed, and resistance recorded by Peloton are sent to Garmin Connect, along with distance values. If you've paired a heart rate monitor to the Peloton bike during the ride, second-by-second pulse is uploaded and viewable with the other data within Garmin Connect. While resistance values are included, it isn't obvious where Garmin displays or otherwise uses it.
+Second-by-second power, cadence, speed, and resistance recorded by Peloton are sent to Garmin Connect, along with distance values. If you've paired a heart rate monitor to the Peloton bike during the ride, second-by-second pulse is uploaded and viewable with the other data within Garmin Connect. While resistance settings are included, it isn't obvious where Garmin displays or otherwise uses them.
 
 A major distinguishing feature of this implementation is that the distance/time of your Peloton rides will count toward Garmin badges and challenges while bringing all the power/cadence data into Garmin at the same time. Peloton rides recorded on your Garmin watch and synched to Garmin would have heart rate data and elapsed time and can be edited after-the-fact for a total distance applicable to a Garmin challenge, but those activities won't have any power/cadence data. Conversely, activities uploaded through the Strava workaround and other alternatives will likely have power, cadence, distance, and time [and possibly heart rate], but the distance or time won't count toward Garmin challenges. This solution ticks all those boxes.
 
