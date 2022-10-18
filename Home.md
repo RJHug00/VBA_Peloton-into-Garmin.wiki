@@ -14,7 +14,7 @@ Recording Peloton rides on your Garmin watch becomes largely optional and superf
 There are other ways to get Peloton data into Garmin Connect. [A Python implementation by philosowaffle](https://github.com/philosowaffle/peloton-to-garmin) is mentioned by name in a major Peloton group within Garmin Connect but looking at the rides of group members suggests the tool isn't often used. It is reportedly a solid implementation; I'm just not a Python enthusiast. As mentioned above, such implementations are unlikely to produce activities that 'count' toward Garmin Connect challenges and badges, which was a major motivation for working to solve this problem.
 
 ## One-time Setup
-1. Download an existing activity from Garmin to which we refer in step #3:<p>
+1. Download an existing activity from Garmin to which we refer in step #3d:<p>
    <ol type="A">
    <li>Right-click and open this link in a new tab: <a href="https://connect.garmin.com/modern/activities">All Activities</a> [login to Garmin Connect as necessary]</li>
    <li>Click on the title of any activity of any type that was recorded by your watch [i.e. not a manually-entered activity]</li>
@@ -31,7 +31,7 @@ There are other ways to get Peloton data into Garmin Connect. [A Python implemen
 
 2. Download the Excel .XLSM file containing the VBA code:
    <ol type="A">
-   <li><a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin/raw/main/Peloton-to-Garmin.xlsm">Clicking here</a> will download the file but is not normally expected to open the workbook nor run the VBA code.</li>
+   <li><a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin/raw/main/Peloton-to-Garmin.xlsm">Clicking here</a> will download the file but is not normally expected to open the workbook nor run the VBA code</li>
    <li>With Windows Explorer, navigate to the folder containing the downloaded file [the FIT file we downloaded should be there too]</li>
    <li>Cut or Copy the file and the Paste it into a more convenient personal folder of your choosing such as<br>C:\Users\&lt;you&gt;\Documents</li>
    <li>With Windows Explorer navigated to the folder where you chose to store the Excel XLSM file, right click on the file and select 'Properties'</li>
@@ -45,8 +45,8 @@ There are other ways to get Peloton data into Garmin Connect. [A Python implemen
    For Excel's first start on this file, macros (i.e. VBA) will be disabled</li>
    <li>Click 'Enable Content' to allow the VBA code to execute</li>
    <li>Click the Button on the Excel worksheet labeled 'Get my watch identity from an existing FIT file'</li>
-   <li>In the file chooser dialog, navigate to the 'Downloads' folder and select the FIT file downloaded in Step #1</li>
-   <li>Make a note of the product code and ID values that appear</li>
+   <li>In the file chooser dialog, navigate to the 'Downloads' folder and select the FIT file downloaded in Step #1g</li>
+   <li>Note of the product code and ID values that are displayed for use in Step #4c</li>
    <li>Save and Exit Excel [you are not yet setup to run the actual Peloton macro code]
    </ol>
 
