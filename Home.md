@@ -45,7 +45,7 @@ There are other ways to get Peloton data into Garmin Connect. [A Python implemen
    For Excel's first start on this file, macros (i.e. VBA) will be disabled</li>
    <li>Click 'Enable Content' to allow the VBA code to execute</li>
    <li>Click the Button on the Excel worksheet labeled 'Get my watch identity from an existing FIT file'</li>
-   <li>In the file chooser dialog, navigate to the 'Downloads' folder and select the downloaded FIT file</li>
+   <li>In the file chooser dialog, navigate to the 'Downloads' folder and select the FIT file downloaded in Step #1</li>
    <li>Make a note of the product code and ID values that appear</li>
    <li>Save and Exit Excel [you are not yet setup to run the actual Peloton macro code]
    </ol>
