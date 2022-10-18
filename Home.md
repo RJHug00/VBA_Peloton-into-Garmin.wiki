@@ -27,7 +27,7 @@ There are other ways to get Peloton data into Garmin Connect. A Python implement
    <li>Leave this Windows Explorer open - we're going to use it again in the next step</li>
    </ol>
 
-<ul>While you can [download the individual .BAS files](https://github.com/RJHug00/VBA_Peloton-into-Garmin) and import them into an Excel workbook or Access database of your own creation, the below setup instructions are based on use of this project's downloadable Excel .XLSM file. The Discussions area identifies the steps to roll-your-own Excel workbook from these .BAS files.</ul>
+<ul>While you can <a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin">download the individual .BAS files</a> and import them into an Excel workbook or Access database of your own creation, the below setup instructions are based on use of this project's downloadable Excel .XLSM file. The Discussions area identifies the steps to roll-your-own Excel workbook from these .BAS files.</ul>
 
 2. Download the Excel .XLSM file containing the VBA code:
    <ol type="A">
