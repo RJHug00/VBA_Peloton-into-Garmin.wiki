@@ -73,7 +73,7 @@ There are other ways to get Peloton data into Garmin Connect. [A Python implemen
 This completes the one-time setup. Future changes to your Peloton or Garmin passwords or use of a different Garmin watch will of course require you to use Windows regedit to modify the values you just established.
 
 ## Performing a conversion and Garmin upload
-With the Excel workbook open, operation is as simple as clicking the button on the P2G sheet. Every minute of Peloton riding will take about two seconds to process.  A slow or unstable network connection can make it take longer. In the most general terms, a typical Peloton ride should take about three minutes to convert and upload into Garmin.
+With the Excel workbook open, operation is as simple as clicking the button on the P2G sheet. Every minute of Peloton riding will take about two seconds to process, but a slow or unstable network connection will make it take longer. Typically, each Peloton ride should take about three minutes to convert and upload into Garmin.
 
 If you embedded the VBA logic into your own Excel workbook or into Access, you might not have a specific pushbutton in the workbook, but you can invoke the macro like any other by pressing Alt-F8 and then running the macro named ConvertPelotonRideToGarminActivity. Sophisticated users may have assigned a keyboard shortcut to invoke the macro directly or may even run the macro automatically through the Workbook_Open() event handler.
 
