@@ -33,7 +33,7 @@ There are other ways to get Peloton data into Garmin Connect. [A Python implemen
    <ol type="A">
    <li><a href="https://github.com/RJHug00/VBA_Peloton-into-Garmin/raw/main/Peloton-to-Garmin.xlsm">Clicking here</a> will download the file but is not normally expected to open the workbook nor run the VBA code.</li>
    <li>With Windows Explorer, navigate to the folder containing the downloaded file [the FIT file we downloaded should be there too]</li>
-   <li>Cut or Copy the file and the Paste it into a more convenient personal folder of your choosing such as C:\Users\&lt;you&gt;\Documents</li>
+   <li>Cut or Copy the file and the Paste it into a more convenient personal folder of your choosing such as<br>C:\Users\&lt;you&gt;\Documents</li>
    <li>With Windows Explorer navigated to the folder where you chose to store the Excel XLSM file, right click on the file and select 'Properties'</li>
    <li>Near the bottom of the popup window, click the checkbox titled 'Unblock'. Then click the OK button</li>
    <li>Leave this Windows Explorer open and in this folder - we're going to use it again in the next step</li>
